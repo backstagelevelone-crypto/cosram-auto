@@ -51,7 +51,7 @@ export const DISPLAY_PARTNERS = [
   },
   {
     name: "abcarconnect.com",
-    logo: "/partners/abcarwhitefundal2.png",
+    logo: "/partners/abcarwhitefundal3.png",
     width: 340,
     height: 180,
     href: "https://abcarconnect.com",

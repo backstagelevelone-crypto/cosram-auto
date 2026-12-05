@@ -50,6 +50,13 @@ export const DISPLAY_PARTNERS = [
     href: "https://cosramrecovery.ro",
   },
   {
+    name: "abcarconnect.com",
+    logo: "/partners/abcarwhite.jpeg",
+    width: 160,
+    height: 60,
+    href: "https://abcarconnect.com",
+  },
+  {
     name: "Gustulegeei.ro",
     logo: "/partners/logogustulegeei.ro.png",
     width: 160,

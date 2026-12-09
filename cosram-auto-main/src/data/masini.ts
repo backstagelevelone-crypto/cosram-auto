@@ -165,7 +165,7 @@ export const masini: Masina[] = [
       "MODEL TREND"
     ],
     "evaluareTehnica": "Această mașină a trecut prin verificarea noastră tehnică și este complet pregătită de drum. Te poți urca la volan cu încredere — fără reparații ascunse, fără surprize. Doar formalitățile de înmatriculare te mai despart de prima ta cursă",
-    "disponibil": "Disponibil",
+    "disponibil": "Vandut",
     "galerie": [
       "/images/masini/ford-focus-2012/01.jpg",
       "/images/masini/ford-focus-2012/02.jpg",

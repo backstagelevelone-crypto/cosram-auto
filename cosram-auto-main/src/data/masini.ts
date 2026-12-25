@@ -55,6 +55,38 @@ export const masini: Masina[] = [
   },
   {
     "_id": "0165820a-0ea1-4455-7402-483e6af91e29",
+    "slug": "passatcomfxenon",
+    "marca": "VW ",
+    "model": "Passat",
+    "an": 2007,
+    "kilometraj": 294000,
+    "pret": 4399,
+    "combustibil": "Diesel",
+    "cutieViteze": "Manuala",
+    "motor": "2.0 ",
+    "putere": 140,
+    "caroserie": "Combi",
+    "culoare": "Negru",
+    "nrUsi": 5,
+    "tractiune": "FWD",
+    "inspectieTehnica": "NEINMATRICULAT",
+    "dotari": [
+      "MODEL Comfortline"
+    ],
+    "evaluareTehnica": "Xenon full adaptive etc Această mașină a trecut prin verificarea noastră tehnică și este complet pregătită de drum. Te poți urca la volan cu încredere — fără reparații ascunse, fără surprize. Doar formalitățile de înmatriculare te mai despart de prima ta cursă",
+    "disponibil": "Disponibil",
+    "galerie": [
+      "/images/masini/Passat2.0tdiBMP/1.jpg",
+      "/images/masini/Passat2.0tdiBMP/2.jpg",
+      "/images/masini/Passat2.0tdiBMP/3.jpg",
+      "/images/masini/Passat2.0tdiBMP/4.jpg",
+      "/images/masini/Passat2.0tdiBMP/5.jpg",
+      "/images/masini/Passat2.0tdiBMP/6.jpg,
+      "/images/masini/Passat2.0tdiBMP/7.jpg"
+    ]
+  },
+  {
+    "_id": "0165820a-0ea1-4455-7402-483e6af91e29",
     "slug": "passathighline2",
     "marca": "VW ",
     "model": "Passat",

@@ -145,6 +145,15 @@ function PricePanel({
      */
     trackContactClick("WhatsApp_Form");
 
+    // Google Ads - conversie pentru solicitarea WhatsApp din formular.
+    // Numele mașinii este trimis ca parametru pentru identificarea solicitării.
+    if (typeof window !== "undefined" && typeof (window as any).gtag === "function") {
+      (window as any).gtag("event", "conversion", {
+        send_to: "AW-16466740120/F-9rCMS9ytQdEJiH-qs9",
+        car_name: displayName,
+      });
+    }
+
     const mesaj = `🚗 Solicitare nouă de pe site
 
 Mașină:
@@ -473,6 +482,14 @@ export default function CarDetailView({
       (window as any).fbq("track", "Contact", {
         content_name: displayName,
         contact_type: "WhatsApp_Mobile_Bottom",
+      });
+    }
+
+    // Google Ads - conversie pentru butonul WhatsApp din bara mobilă.
+    if (typeof window !== "undefined" && typeof (window as any).gtag === "function") {
+      (window as any).gtag("event", "conversion", {
+        send_to: "AW-16466740120/F-9rCMS9ytQdEJiH-qs9",
+        car_name: displayName,
       });
     }
   };

@@ -81,7 +81,7 @@ export const masini: Masina[] = [
       "/images/masini/Passat2.0tdiBMP/3.jpg",
       "/images/masini/Passat2.0tdiBMP/4.jpg",
       "/images/masini/Passat2.0tdiBMP/5.jpg",
-      "/images/masini/Passat2.0tdiBMP/6.jpg,
+      "/images/masini/Passat2.0tdiBMP/6.jpg",
       "/images/masini/Passat2.0tdiBMP/7.jpg"
     ]
   },

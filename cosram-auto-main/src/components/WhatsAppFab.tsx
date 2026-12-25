@@ -1,3 +1,4 @@
+
 "use client";
 
 import { MessageCircle } from "lucide-react";
@@ -7,9 +8,17 @@ export default function WhatsAppFab() {
   const whatsappLink = SITE.whatsapp;
 
   const trackContactClick = (tipContact: string) => {
+    // Meta Pixel - păstrat
     if (typeof window !== "undefined" && (window as any).fbq) {
       (window as any).fbq("track", "Contact", {
         contact_type: tipContact,
+      });
+    }
+
+    // Google Ads Conversion
+    if (typeof window !== "undefined" && (window as any).gtag) {
+      (window as any).gtag("event", "conversion", {
+        send_to: "AW-16466740120/F-9rCMS9ytQdEJiH-qs9",
       });
     }
   };

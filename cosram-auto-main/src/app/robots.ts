@@ -5,6 +5,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
+      disallow: ["/rate-fara-avans"],
     },
     sitemap: "https://www.cosram.ro/sitemap.xml",
   };

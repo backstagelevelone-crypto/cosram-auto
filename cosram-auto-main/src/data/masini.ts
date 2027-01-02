@@ -303,7 +303,7 @@ export const masini: Masina[] = [
     "model": "520D",
     "an": 2006,
     "kilometraj": 309000,
-    "pret": 5999,
+    "pret": 6499,
     "combustibil": "Diesel",
     "cutieViteze": "Manuala",
     "motor": "M47",
